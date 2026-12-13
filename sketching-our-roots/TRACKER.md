@@ -39,8 +39,13 @@ Last updated: Dec 13, 2026 · *Merge into the `~/asa-workbooks` TRACKER.md, whic
 1. **Kano dye pits, "a thousand years":** Kofar Mata is traditionally dated to **1498**, so about 500 years. The book uses "more than 500 years" `[VERIFY]`. Block 2 scene 8 text is unaffected (no text in the image).
 2. **Mansa Musa, "schools and libraries built":** the record supports bringing back **scholars, an architect (al-Sahili) and books**, and the Djinguereber mosque. "Built libraries" is an overstatement. Reworded `[VERIFY]`.
 3. **Queen Amina:** her historicity is debated, and the walls are attributed to her by tradition. Text uses "the stories say" `[VERIFY]`.
-4. **"If you want to go fast, go alone…":** widely called an African proverb, but its origin is unverified. Teachers to keep it or swap in a cleared Shona proverb.
+4. **"If you want to go fast, go alone…":** DROPPED. Under the brand guide, a proverb whose origin can't be verified is not used, and proverbs are always credited to a people, never "African". A Shona slot is open for the teachers.
 5. **The "Ubuntu children's race" anecdote (V1 U5):** a popular modern story with no verified source. It must be labelled as a parable, or replaced.
+
+## Brand guide v1.0 (Asa Culture House) applied
+- Name: **Asa Culture House** (replaces Asa Creative House). Books carry "A program of Asa Culture House" where an endorsement is needed.
+- Illustration = the guide's "Playful" style: painted or 3D characters in real dress, never caricatured, with a teacher from each culture reviewing.
+- Proverbs: one per piece, credited to the people, original language first with tone marks, then English. Unverifiable proverbs are removed.
 
 ## Open items for Sunny
 - [ ] Child guide names, and Grandma's name and relation to Femi

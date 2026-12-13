@@ -35,8 +35,8 @@ Every story fact, proverb and translation is `[VERIFY]` until the teachers clear
 
 | # | Story | Kind | Region | Thread | Proverb strip |
 |---|---|---|---|---|---|
-| 3 | **The Walls With No Glue** (Great Zimbabwe) | Historical event | Shona, Zimbabwe | *Every stone holds its neighbour up.* | "If you want to go fast, go alone; if you want to go far, go together." `[VERIFY: commonly called "African"; the exact origin is disputed. Teachers to decide whether to use it or replace it with a cleared Shona proverb]` |
-| 4 | **Imhotep's Stairway to the Sky** | Icon | Ancient Egypt (Kemet) | *One good idea needs many hands to stand up.* | "Many hands make light work." (Swahili: "Kidole kimoja hakivunji chawa": one finger cannot crush a louse) `[VERIFY]` |
+| 3 | **The Walls With No Glue** (Great Zimbabwe) | Historical event | Shona, Zimbabwe | *Every stone holds its neighbour up.* | `[TEACHERS: source a cleared Shona proverb. The brand guide says that if a proverb's origin can't be verified, don't use it, so "go fast, go alone…" is dropped]` |
+| 4 | **Imhotep's Stairway to the Sky** | Icon | Ancient Egypt (Kemet) | *One good idea needs many hands to stand up.* | "Kidole kimoja hakivunji chawa": one finger cannot crush a louse. (Swahili proverb; used here because this unit has no cleared Egyptian proverb) `[VERIFY]` |
 
 - **Look Closely:** draw the chevron (zigzag) pattern of the Great Enclosure wall. Colour the Zimbabwe Bird (soapstone). Build a "step pyramid" from blocks or cut paper squares.
 - **Do It Together:** build a tower as a family with no tape and no glue. Each person places one block at a time.

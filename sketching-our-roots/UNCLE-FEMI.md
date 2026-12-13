@@ -53,6 +53,22 @@ She is the elder; he is the bridge to today. `[CONFIRM with Sunny: is she his mo
   Must be an **original recording or licensed** music. No AI music sold as live musicians without a label. `[Sunny to approve the musicians or sources]`
 - A softer variant (kora only) introduces Grandma's fireside segments.
 
+## Likeness facts (from Sunny's 3 photos, Dec 13, 2026)
+- Fully **shaved/bald head**, smooth, with a tall oval head shape
+- Deep brown skin with warm undertones; dark brown eyes
+- **Short, neat goatee and moustache**, with light stubble along the jaw
+- Tall, lean-to-medium build with long arms
+- Calm, level resting expression in the photos. The character keeps that face shape but adds Uncle Femi's warm smile and energy.
+- Real wardrobe: tailored blazers (blue check, cream) over dark or light shirts. **Proposal:** keep a tailored silhouette for continuity, made
+  Asa: an aso-oke purple and gold patterned shirt (or a short agbada-cut top) under an open cream blazer with aso-oke trim, and dark trousers.
+- No headwrap or cap: his bald head is part of the likeness.
+
+## Brand guide alignment (Asa Culture House v1.0)
+- Illustration style = the guide's **"Playful"** style: warm painterly or 3D characters in **real Yoruba dress**, culturally accurate,
+  **never caricatured**, and reviewed by a teacher from the culture.
+- Palette: Palm Cream #EFE4D4 ground, Kola Ink #2A160D, Aso-oke Purple #491F68, Sunlit Ochre #EFC25B, Logo Gold #D4891A, Coral Bead Red #9A1B0E, Adire Indigo #1B2A55. One accent per piece (coral **or** indigo).
+- Voice check: the guide's voice is "a proud aunt who is also very organised". Uncle Femi is the energetic uncle version of the same voice: warm, plain, specific, never preachy. He asks "Why?" and "What if?"
+
 ## Character sheet checklist (for Higgsfield, Block 4)
 **What Sunny supplies:** 6–10 photos with good light: front, three-quarter left and right, profile, a big smile, a laugh, a "wonder"
 face, and one full-body shot in (or close to) the chosen outfit.
